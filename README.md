@@ -1,4 +1,4 @@
 # git-repo
 this is my first git repository.
 <br>
-Author - Rohit Patil
+Author - Rohit Dnyaneshwar Patil
